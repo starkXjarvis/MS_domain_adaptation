@@ -1,0 +1,7 @@
+first,second,delta,better,p,ci_lo,ci_hi
+MS-Cons,ERM (pooled),-11.0,6/9,0.098,-23.9,-1.1
+MS-Cons,ERM + target BN,-6.8,6/9,0.164,-15.8,0.7
+MS-Cons,"ERM, param.-matched",-9.4,6/9,0.129,-20.2,-0.7
+MS-Cons,MMD,-13.7,8/9,0.012,-22.8,-6.1
+MS-Cons,Deep CORAL,-13.4,8/9,0.008,-22.0,-6.2
+MS-Cons,MS (no consistency),-5.6,6/9,0.055,-11.1,-1.1

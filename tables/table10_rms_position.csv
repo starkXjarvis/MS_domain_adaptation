@@ -1,0 +1,4 @@
+machine,x_median,x_pct,x_below_p5,y_median,y_pct,y_below_p5,z_median,z_pct,z_below_p5
+M1,311,26,22,84,5,48,46,15,12
+M2,314,27,2,190,70,0,71,88,0
+M3,394,75,0,196,73,1,55,40,7
