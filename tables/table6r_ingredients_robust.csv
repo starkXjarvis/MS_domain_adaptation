@@ -1,0 +1,18 @@
+first,second,n_tasks,seeds,delta,better,p_wilcoxon,p_holm,r_rank_biserial,rot_better,p_rotation_signflip,ci_cluster_lo,ci_cluster_hi,seed_sd_of_diff
+ERM + target BN,ERM (pooled),9,5,-3.1,6/9,0.426,1.0,-0.33,2/3,0.75,-11.7,4.2,8.0
+MMD,ERM (pooled),9,5,2.3,4/9,0.496,1.0,0.29,1/3,0.75,-7.3,10.5,7.8
+Deep CORAL,ERM (pooled),9,5,1.0,4/9,0.82,1.0,0.11,1/3,1.0,-10.6,9.8,8.1
+MMD,ERM + target BN,9,5,5.4,0/9,0.004,0.066,1.0,0/3,0.25,2.8,8.3,5.0
+Deep CORAL,ERM + target BN,9,5,4.0,2/9,0.027,0.41,0.82,0/3,0.25,-0.6,7.3,7.1
+"ERM, param.-matched",ERM (pooled),9,5,-0.4,4/9,0.82,1.0,-0.11,1/3,1.0,-4.2,2.5,7.2
+"MS, no target exposure",ERM (pooled),9,5,-1.8,5/9,0.82,1.0,-0.11,1/3,1.0,-13.6,6.6,9.4
+"MS, no target exposure","ERM, param.-matched",9,5,-1.3,5/9,0.91,1.0,-0.07,2/3,0.75,-11.4,6.6,9.9
+MS (no consistency),"MS, no target exposure",9,5,-1.1,7/9,0.074,0.891,-0.69,3/3,0.25,-2.5,0.4,2.5
+MS (no consistency),"ERM, param.-matched",9,5,-2.5,5/9,0.734,1.0,-0.16,2/3,0.75,-12.8,6.2,9.3
+MS-Cons,MS (no consistency),9,5,-5.8,6/9,0.074,0.891,-0.69,3/3,0.25,-12.0,0.2,8.0
+"ERM, per-domain BN batches",ERM (pooled),9,5,-4.0,4/9,0.82,1.0,-0.11,1/3,1.0,-19.9,6.5,8.8
+Pooled multi-head,"ERM, param.-matched",9,5,-1.2,4/9,1.0,1.0,0.02,1/3,1.0,-12.3,7.9,7.3
+Pooled multi-head + consistency,Pooled multi-head,9,5,-4.0,7/9,0.055,0.766,-0.73,3/3,0.25,-9.3,1.1,7.0
+MS (no consistency),Pooled multi-head,9,5,-1.3,7/9,0.129,1.0,-0.6,2/3,0.5,-4.1,2.1,8.0
+MS-Cons,Pooled multi-head + consistency,9,5,-3.1,6/9,0.055,0.766,-0.73,3/3,0.25,-7.9,0.6,11.4
+MFSAN (full),MS-Cons,9,3,14.8,0/9,0.004,0.066,1.0,0/3,0.25,6.9,22.5,9.5

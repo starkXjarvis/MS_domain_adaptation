@@ -21,6 +21,10 @@ Run the notebooks in this order. Steps 0–1 ran on Google Colab; steps 2–6 on
 | 5 | `experiments/05_signal_shift.ipynb` | cache | `phase6c_features.npz`, `phase6c_tool_stats.csv` | Tables 9–10, Fig. 4 |
 | 6 | `experiments/06_nasa_controlled.ipynb` | `mill.mat` | `phase6d.csv` | Table 8 |
 | 7 | `analysis/07_tables_figures.ipynb` (`.py`) | `results/` | `tables/`, `figures/` | all tables and Figs. 3–4 |
+| 6b | `experiments/06b_nasa_sourcescale.ipynb` | `mill.mat` | `phase6f.csv` | Table 8 (revision: label scale from source conditions only) |
+| 8 | `experiments/08_revision_grid.ipynb` | cache, `phase6a.csv` | `phase8.csv`, `preds/*.npz` | revision controls: pooled multi-head, per-domain BN, full MFSAN, alignment weights, seeds 3–4 |
+| 8a | `analysis/08_robust_stats.py` | `results/` | `tables/table5r_*`, `table6r_*`, `tableA6_*` | Holm, rank-biserial, rotation-cluster bootstrap and sign-flip tests |
+| 9 | `analysis/09_wear_stage.py` | `preds/` | `tables/table11_*`, `table12_*` | error by wear stage, tool-change calls |
 
 After step 1, upload the cache folder as a Kaggle dataset and attach it to the notebooks of steps 2–5.
 Steps 3, 4 and 6 skip rows that already exist in their output CSV, so a long grid can be split over several sessions
@@ -42,6 +46,8 @@ python analysis/07_tables_figures.py        # reads results/, writes tables/ and
 | `results/phase6c_*` | | Label-free signal features and per-tool amplitude statistics |
 | `results/phase6d.csv` | | NASA milling, controlled protocol (5 seeds) |
 | `results/phase2a_*.csv` | | ERM, support-oracle and full-oracle bounds (5 seeds) |
+| `results/phase6f.csv` | | NASA milling rerun with the label scale taken from source conditions only (replaces `phase6d.csv`) |
+| `results/phase8.csv` | method × target × seed | Revision runs; also `oracle_mae`/`oracle_ep` (target MAE at the best epoch in hindsight, diagnostic only) |
 
 Method labels: `P-` pooled learners (`P-ERM`, `P-ERM-tgtBN` = BN-exposure control, `P-ERMwide` = parameter-matched,
 `P-MMD`, `P-CORAL`); `MS-` multi-source learners (`MS-ERM` = no consistency, `MS-cons` = proposed recipe).

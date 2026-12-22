@@ -89,7 +89,7 @@ fig, axs = plt.subplots(1, 3, figsize=(12, 2.6))
 for c, ax in enumerate(axs):
     r = F[:, names.index(f'ch{c}_rms')]
     ax.boxplot([r[mach == M] for M in ['M1', 'M2', 'M3']], orientation='horizontal', tick_labels=['M1', 'M2', 'M3'], showfliers=False)
-    ax.set_title(f'Force channel {"xyz"[c]}'); ax.set_xlabel('Window RMS (raw units)')
+    ax.set_title(f'Force channel {"xyz"[c]}'); ax.set_xlabel('Window RMS force (N)')
 fig.tight_layout(); fig.savefig(f'{FIG}/fig4_rms_per_machine.png', dpi=300)
 
 def to_network_scale(idx, tl, support):  # per-domain channel standardisation, as in training
